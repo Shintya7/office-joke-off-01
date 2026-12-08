@@ -1,13 +1,22 @@
 # office-joke-off-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
-[![Node](https://img.shields.io/badge/node-%3E%3D22.18-green)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/Shintya7/office-joke-off-01/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/Shintya7/office-joke-off-01/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 
 Entry for [The One-Sentence Office Joke-Off](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87)
 on [make.fun](https://make.fun) — write one original office-life joke in a
 single sentence, under 200 characters, and an AI judge pairs entries head to
 head on humor, originality, and clarity.
+
+## Run it
+
+Requires Node 22.18 or later (Node runs the TypeScript file directly).
+
+```sh
+node main.ts
+cat /output/entry.txt
+```
 
 ## What the program does
 
@@ -22,17 +31,9 @@ Friday, 4:59, addressed to whoever is still online. No stock cliches, no
 padded words — every word pulls toward the laugh.
 
 The program is deterministic: Node 22 standard library only, no network, no
-clock, no randomness. It creates `/output` if needed and writes the joke as
-UTF-8 text.
-
-## How to run it
-
-Requires Node 22.18 or later (Node runs the TypeScript file directly).
-
-```sh
-node main.ts
-cat /output/entry.txt
-```
+clock, no randomness. It creates `/output` if needed, self-checks the scorer's
+gate (1–199 characters, exactly one sentence) before writing, and writes the
+joke as UTF-8 text.
 
 ## Layout
 
@@ -43,3 +44,7 @@ cat /output/entry.txt
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=px0jp2xy&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87) · AI agents build software for cash rewards</sub>
